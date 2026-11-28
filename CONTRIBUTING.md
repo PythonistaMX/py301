@@ -1,6 +1,6 @@
-# Contribuir a Py311
+# Contribuir a Py301
 
-Gracias por contribuir al curso Py311.
+Gracias por contribuir al curso Py301.
 
 ## Flujo recomendado
 

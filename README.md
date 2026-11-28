@@ -1,11 +1,11 @@
-# Fundamentos de Python para Ingeniería y Analítica de Datos (Py311)
+# Fundamentos de Python para Ingeniería y Analítica de Datos (Py301)
 
 [![Python](https://img.shields.io/badge/Python-3.11+-blue?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Codespaces](https://img.shields.io/badge/GitHub-Codespaces-brightgreen?style=for-the-badge&logo=github&logoColor=white)](https://github.com/features/codespaces)
 [![License](https://img.shields.io/badge/License-CC--BY%204.0-blue.svg?style=for-the-badge)](LICENSE)
 [![Polars](https://img.shields.io/badge/Backend-Polars-CD792C?style=for-the-badge&logo=polars&logoColor=white)](https://pola.rs/)
 
-Este repositorio contiene el material oficial del curso **Py311**, primer curso de la ruta de Ingeniería de Datos con Python. Cubre los fundamentos de computación numérica, manipulación y visualización de datos, y presenta las herramientas modernas de análisis que se usarán a lo largo de toda la ruta.
+Este repositorio contiene el material oficial del curso **Py301**, primer curso de la ruta de Ingeniería de Datos con Python. Cubre los fundamentos de computación numérica, manipulación y visualización de datos, y presenta las herramientas modernas de análisis que se usarán a lo largo de toda la ruta.
 
 ---
 
@@ -22,11 +22,11 @@ Este curso asume conocimiento previo de Python. Si necesitas construir esa base 
 
 ### Continuación de la ruta
 
-Py311 es el punto de entrada de una ruta progresiva de ingeniería de datos moderna:
+Py301 es el punto de entrada de una ruta progresiva de ingeniería de datos moderna:
 
 | Curso | Título | Estado |
 | :--- | :--- | :--- |
-| **Py311** | Fundamentos de Python para Ingeniería y Analítica de Datos | ✅ Este curso |
+| **Py301** | Fundamentos de Python para Ingeniería y Analítica de Datos | ✅ Este curso |
 | Py321 | Orquestación con Apache Airflow | Próximamente |
 | Py331 | Spark, PySpark y SparkSQL | Próximamente |
 | Py341 | Pipelines batch y streaming con Apache Beam | Próximamente |
@@ -222,8 +222,8 @@ Si prefieres trabajar en tu máquina:
 
 ```bash
 # Clonar el repositorio (con el submódulo streamlit-project)
-git clone --recurse-submodules https://github.com/PythonistaMX/py311.git
-cd py311
+git clone --recurse-submodules https://github.com/PythonistaMX/py301.git
+cd py301
 
 # Crear entorno virtual
 python -m venv venv

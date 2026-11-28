@@ -58,7 +58,7 @@ def archivos_sin_manifiesto(archivos: list[dict]) -> list[str]:
 
 
 def revisar_url(url: str, timeout: float = 20) -> str:
-    peticion = urllib.request.Request(url, headers={"User-Agent": "py311-verificar-datos"})
+    peticion = urllib.request.Request(url, headers={"User-Agent": "py301-verificar-datos"})
     try:
         with urllib.request.urlopen(peticion, timeout=timeout) as respuesta:
             return f"HTTP {respuesta.status}"

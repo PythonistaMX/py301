@@ -1,4 +1,4 @@
-# Entorno del curso Py311 (Python 3.11)
+# Entorno del curso Py301 (Python 3.11)
 # Versiones fijadas el 2026-11-10 y probadas con todos los notebooks:
 # no actualizar durante una edición del curso.
 

@@ -56,7 +56,7 @@ DESTINO = Path(__file__).resolve().parent.parent / "data" / "pib_banco_mundial.c
 
 def consultar(url: str, intentos: int = 3) -> list:
     """Regresa la respuesta JSON de la API; reintenta si el servidor tarda."""
-    peticion = urllib.request.Request(url, headers={"User-Agent": "py311-datos"})
+    peticion = urllib.request.Request(url, headers={"User-Agent": "py301-datos"})
     for intento in range(1, intentos + 1):
         try:
             with urllib.request.urlopen(peticion, timeout=180) as respuesta:
