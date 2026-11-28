@@ -36,7 +36,7 @@ Gracias por contribuir al curso Py301.
 
 ## Estilo y convenciones
 
-- Usa Python 3.11 o posterior.
+- Usa Python 3.14 o posterior.
 - Prefiere nombres descriptivos en español para el material didáctico.
 - Mantén los ejemplos reproducibles y autoexplicativos.
 - Evita dependencias innecesarias. Si agregas una, fíjala con `==` en `requirements.txt`.
