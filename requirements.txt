@@ -1,10 +1,10 @@
-# Entorno del curso Py301 (Python 3.11)
-# Versiones fijadas el 2026-11-10 y probadas con todos los notebooks:
+# Entorno del curso Py301 (Python 3.14 o posterior)
+# Versiones fijadas y probadas con todos los notebooks en Python 3.14 y 3.15:
 # no actualizar durante una edición del curso.
 
 # Core Científico
-numpy==2.4.6
-scipy==1.17.1
+numpy==2.5.5
+scipy==1.18.1
 pandas==3.1.1        # Necesario para soporte robusto de PyArrow
 pyarrow==26.0.1      # Motor de backend
 polars==2.2.0        # Nuevo motor DataFrame
