@@ -1,6 +1,6 @@
 # Fundamentos de Python para Ingeniería y Analítica de Datos (Py301)
 
-[![Python](https://img.shields.io/badge/Python-3.11+-blue?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/Python-3.14+-blue?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Codespaces](https://img.shields.io/badge/GitHub-Codespaces-brightgreen?style=for-the-badge&logo=github&logoColor=white)](https://github.com/features/codespaces)
 [![License](https://img.shields.io/badge/License-CC--BY%204.0-blue.svg?style=for-the-badge)](LICENSE)
 [![Polars](https://img.shields.io/badge/Backend-Polars-CD792C?style=for-the-badge&logo=polars&logoColor=white)](https://pola.rs/)
@@ -212,7 +212,7 @@ En cada *push* y *pull request* a `main`, el workflow **Notebooks Smoke Test** e
 3. Haz clic en **"Create codespace on main"**.
 
 El entorno se iniciará automáticamente con:
-* Python 3.11
+* Python 3.15
 * JupyterLab
 * Todas las librerías instaladas (Polars, Streamlit, etc.)
 * Puertos configurados para visualizar tus apps.
