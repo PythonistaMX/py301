@@ -1,4 +1,4 @@
-# Fundamentos de Python para Ingeniería y Analítica de Datos (Py301)
+# El ecosistema de datos de Python: de NumPy a Polars (Py301)
 
 [![Python](https://img.shields.io/badge/Python-3.14+-blue?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Codespaces](https://img.shields.io/badge/GitHub-Codespaces-brightgreen?style=for-the-badge&logo=github&logoColor=white)](https://github.com/features/codespaces)
@@ -26,7 +26,7 @@ Py301 es el punto de entrada de una ruta progresiva de ingeniería de datos mode
 
 | Curso | Título | Estado |
 | :--- | :--- | :--- |
-| **Py301** | Fundamentos de Python para Ingeniería y Analítica de Datos | ✅ Este curso |
+| **Py301** | El ecosistema de datos de Python: de NumPy a Polars | ✅ Este curso |
 | Py321 | Orquestación con Apache Airflow | Próximamente |
 | Py331 | Spark, PySpark y SparkSQL | Próximamente |
 | Py341 | Pipelines batch y streaming con Apache Beam | Próximamente |
