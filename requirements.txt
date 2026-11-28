@@ -3,7 +3,7 @@
 # no actualizar durante una edición del curso.
 
 # Core Científico
-numpy==2.4.6
+numpy==2.5.5
 scipy==1.17.1
 pandas==3.1.1        # Necesario para soporte robusto de PyArrow
 pyarrow==26.0.1      # Motor de backend
