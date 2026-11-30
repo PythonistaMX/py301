@@ -62,6 +62,28 @@ El curso consta de **14 sesiones de 2 horas** (28 horas totales), divididas en 4
 | **IV. Arrow y Polars** | Formato Arrow, Polars, consultas diferidas y datos más grandes que la memoria | `PyArrow`, `Polars` |
 | *Demo* | Un *dashboard* interactivo sin desarrollo web | `Streamlit` |
 
+### Sesiones
+
+Las **14 sesiones de 2 horas** (28 horas en total) se agrupan así. El contenido de clase no se recorta; la demo `39` cierra la sesión 14 y el *notebook* `40` es un tema extra, fuera de esas 28 horas.
+
+| Sesión | Notebooks | Tema |
+| :--- | :--- | :--- |
+| 1 | 01, 02, 03 | Ecosistema y conceptos básicos de *NumPy*; creación de arreglos |
+| 2 | 04, 05 | Arreglos aleatorios; indexado, rebanado y *broadcasting* |
+| 3 | 06 | Manipulación de arreglos |
+| 4 | 07, 08 | Análisis numérico y álgebra lineal |
+| 5 | 09, 10, 11 | Introducción a *pandas*, tipos y operaciones básicas |
+| 6 | 12, 13 | Índices, multiíndices y datos categóricos |
+| 7 | 14, 15, 16, 17, 18 | Uniones, `merge`, `filter`, `apply` y enmascaramiento |
+| 8 | 19, 20 | Herramientas de análisis y limpieza de nulos |
+| 9 | 21, 22, 23 | Transformación, fechas y texto |
+| 10 | 24, 25, 26, 27 | `groupby`, ventanas, almacenamiento y gráficos con *pandas* |
+| 11 | 28, 29, 30 | *Matplotlib*: introducción, figuras y personalización |
+| 12 | 31, 32, 33 | Tipos de gráficos, *Seaborn* y `seaborn.objects` |
+| 13 | 34, 35 | *PyArrow* e introducción a *Polars* |
+| 14 | 36, 37, 38 y demo 39 | Expresiones y uniones de *Polars*, consultas diferidas y demo de *Streamlit* |
+| Extra | 40 | Gramática de gráficos con *plotnine* (fuera de las 28 horas) |
+
 ### 📚 Contenidos
 
 
@@ -159,7 +181,9 @@ Los notebooks `34` a `38` usan los mismos datos sintéticos de ventas (`data/ven
 
 #### 📘 Autoestudio
 
-Algunas secciones avanzadas de los notebooks `34` a `38` no se ven en clase: llevan el título «📘 Autoestudio», un aviso con lo que se aprende, los requisitos y el tiempo estimado, y terminan con un ejercicio y una celda que comprueba el resultado con `assert`. Ninguna sección de clase depende de ellas.
+Los *notebooks* de clase `02` a `38` cierran con un ejercicio de recuperación en autoestudio (dos en `06`, `11`, `19`, `31`, `32` y `35`): un encabezado «📘 Autoestudio», la tarea, un esqueleto y una celda que comprueba el resultado con `assert`. En conjunto son unos 300 minutos, fuera de las 28 horas de clase. El tema extra `40` incluye un ejercicio opcional del mismo formato. En clase sólo se señala el bloque al cierre.
+
+Además, algunas secciones avanzadas de los notebooks `34` a `38` no se ven en clase: llevan el mismo formato y terminan con un ejercicio y una celda que comprueba el resultado con `assert`. Ninguna sección de clase depende de ellas. Su duración aparece en la tabla siguiente (unos 105 minutos).
 
 | Notebook | Sección | Requisitos (en clase) | Tiempo |
 | :--- | :--- | :--- | :---: |

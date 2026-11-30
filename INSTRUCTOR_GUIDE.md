@@ -6,28 +6,30 @@ Guía operativa para impartir el curso con consistencia técnica y pedagógica.
 
 | Sesión | Notebooks | Tema |
 | :--- | :--- | :--- |
-| 1 | 01-03 | Ecosistema y NumPy básico |
-| 2 | 04-06 | Arreglos aleatorios, operaciones y manipulación |
-| 3 | 07-08 | Análisis con NumPy y álgebra lineal |
-| 4 | 09-11 | Introducción a Pandas, tipos y operaciones básicas |
-| 5 | 12-16 | Índices, categóricos, uniones, `merge` y `filter` |
-| 6 | 17-20 | `apply`/`transform`, máscaras, análisis y limpieza |
-| 7 | 21-23 | Transformación, fechas y texto |
-| 8 | 24-26 | `groupby`, ventanas, lectura y escritura |
-| 9 | 27-29 | Gráficas con Pandas; figuras, ejes y líneas en Matplotlib |
-| 10 | 30-31 | Personalización de Matplotlib y tipos básicos de gráficos |
-| 11 | 32-33 | Seaborn |
-| 12 | 34, 35 | PyArrow (unos 75 min) y Polars, parte 1 (unos 45 min: dataframes, lectura y escritura, contextos, selección y filtros) |
-| 13 | 35, 36 | Polars, parte 2 (unos 45 min: transformaciones, nulos, agrupación y la sección «Polars, pandas y Arrow») y expresiones de Polars (unos 75 min) |
-| 14 | 37, 38, 39 | Combinación y remodelado (unos 30 min), consultas diferidas y datos grandes (unos 60 min) y demo de Streamlit (unos 30 min, con `streamlit-project/`) |
-| Extra | 40 | Gramática de gráficos con plotnine: sesión adicional o estudio independiente |
+| 1 | 01, 02, 03 | Ecosistema y conceptos básicos de *NumPy*; creación de arreglos |
+| 2 | 04, 05 | Arreglos aleatorios; indexado, rebanado y *broadcasting* |
+| 3 | 06 | Manipulación de arreglos |
+| 4 | 07, 08 | Análisis numérico y álgebra lineal |
+| 5 | 09, 10, 11 | Introducción a *pandas*, tipos y operaciones básicas |
+| 6 | 12, 13 | Índices, multiíndices y datos categóricos |
+| 7 | 14, 15, 16, 17, 18 | Uniones, `merge`, `filter`, `apply` y enmascaramiento |
+| 8 | 19, 20 | Herramientas de análisis y limpieza de nulos |
+| 9 | 21, 22, 23 | Transformación, fechas y texto |
+| 10 | 24, 25, 26, 27 | `groupby`, ventanas, almacenamiento y gráficos con *pandas* |
+| 11 | 28, 29, 30 | *Matplotlib*: introducción, figuras y personalización |
+| 12 | 31, 32, 33 | Tipos de gráficos, *Seaborn* y `seaborn.objects` |
+| 13 | 34, 35 | *PyArrow* e introducción a *Polars* |
+| 14 | 36, 37, 38 y demo 39 | Expresiones y uniones de *Polars*, consultas diferidas y demo de *Streamlit* |
+| Extra | 40 | Gramática de gráficos con *plotnine* (fuera de las 28 horas) |
 
-Las secciones marcadas con «📘 Autoestudio» en los notebooks 34, 36, 37 y 38 (unos 105 minutos en total) no se ven en clase. Se sugiere asignarlas como actividad puente entre sesiones; cada una termina con un ejercicio que el alumno comprueba solo con `assert` y una solución oculta.
+Cada *notebook* de clase de `02` a `38` (dos ejercicios en `06`, `11`, `19`, `31`, `32` y `35`) cierra con un ejercicio de recuperación en autoestudio, fuera de las 28 horas: unos 300 minutos en total, a razón de 6 u 8 minutos por ejercicio. En clase sólo se señala el bloque al cierre; no se recorta contenido. El `40` incluye un ejercicio opcional del mismo formato.
+
+Las secciones avanzadas marcadas con «📘 Autoestudio» en los notebooks 34, 36, 37 y 38 (unos 105 minutos en total) tampoco se ven en clase. Se sugiere asignarlas como actividad puente; cada una termina con un ejercicio que el alumno comprueba solo con `assert` y una solución oculta.
 
 | Notebook | Sección de autoestudio | Tiempo | Sugerencia |
 | :--- | :--- | :---: | :--- |
-| 34 | Tipos anidados; ChunkedArray y RecordBatch; Conjuntos de datos particionados con PyArrow | 30 min | Entre las sesiones 12 y 13. |
-| 36 | Listas y structs | 15 min | Entre las sesiones 13 y 14. |
+| 34 | Tipos anidados; ChunkedArray y RecordBatch; Conjuntos de datos particionados con PyArrow | 30 min | Después de la sesión 13. |
+| 36 | Listas y structs | 15 min | Después de la sesión 14. |
 | 37 | Combinación por la clave más cercana (`join_asof`) | 10 min | Después de la sesión 14. |
 | 38 | SQL en Polars; Varias consultas a la vez; Destinos particionados y lotes; Medición de rendimiento | 50 min | Después de la sesión 14. |
 
