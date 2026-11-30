@@ -28,7 +28,7 @@ Py301 es el punto de entrada de una ruta progresiva de ingeniería de datos mode
 | :--- | :--- | :--- |
 | **Py301** | El ecosistema de datos de Python: de NumPy a Polars | ✅ Este curso |
 | Py321 | Orquestación con Apache Airflow | Próximamente |
-| Py601 | Ingeniería de datos con PySpark | Próximamente |
+| Py601 | PySpark para ingeniería de datos: de DataFrames a Spark SQL | Próximamente |
 | Py341 | Pipelines batch y streaming con Apache Beam | Próximamente |
 | Py351 | Streaming con Python (RabbitMQ y Kafka) | Próximamente |
 | Py361 | Data Apps: Streamlit, Dash y FastAPI | Próximamente |
