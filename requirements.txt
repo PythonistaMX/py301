@@ -5,7 +5,7 @@
 # Core Científico
 numpy==2.5.5
 scipy==1.18.1
-pandas==3.1.1        # Necesario para soporte robusto de PyArrow
+pandas==3.1.2        # Necesario para soporte robusto de PyArrow
 pyarrow==26.0.1      # Motor de backend
 polars==2.2.0        # Nuevo motor DataFrame
 openpyxl==3.1.5      # Para leer/escribir archivos Excel
@@ -18,8 +18,8 @@ seaborn==0.13.2
 plotnine==0.15.9     # Gramática de gráficos estilo ggplot2
 
 # Aplicaciones Web y Notebooks
-streamlit==1.67.0    # Framework web para apps interactivas
+streamlit==1.68.0    # Framework web para apps interactivas
 jupyter==1.1.1
 ipykernel==7.4.0
-jupyterlab==4.6.6
+jupyterlab==4.6.7
 watchdog==7.1.1      # Mejora el reload automático de Streamlit
